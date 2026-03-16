@@ -1,0 +1,65 @@
+1.md = all answers correct, no extra comment needed (also student used AI so i dont add extra comments)
+2.md = student did extra beyond the instructions i.e. added regex should be noted however he did not apply the instructions fully and missed a few requests which were written in the assignemnt
+3.md = student sent less than 75% of the total assignment (i.e. 2 question out of 4) it does not count, or he answered wrong i.e. answered 100% but correct only 50% 
+4.md = the correct or incorrect or almost correct always in bold, also if the student makes a mistake that show him his code and show hime the correction
+
+general rules-
+1) No commas at end of feedback sentences
+2) you can do three dots ... if it suits it
+3) if the assignemnt is to answer 1 question and he answered one thats ok
+
+all the assignemnt are in assignments folder
+
+i will clone a solution and ask you to check
+i will supply the assignemnt date and the student fodler with files
+
+create your response markdown in the check folder next to the code
+
+find the assignment by the email i am sending, the email exist inside the homework markown
+
+you can ignore fstring quote issues
+do not add summary praise lines at the end of feedback
+do not add lines like:
+"סך הכל פתרון טוב"
+"יש כיוון נכון וגם חשיבה טובה"
+"אחרי תיקון קטן ... זה יהיה מצוין"
+
+if the answers do not match the questions then stop and ask me dont makr everything as incorrect
+
+email to assignment mapping rule:
+i will send only the submission email address
+you must find the matching homework markdown in the assignments folder by the submission email written inside that file
+then use that matched assignment as the grading source
+if no assignment file contains that email then stop and ask me before grading
+
+if the student does work beyond the assignment requirements then mention it explicitly and compliment him
+examples: added colors, better input validation, cleaner structure, extra feature
+for exmaple if he added colors then write:
+יפה שהוספת צבעים!
+you can also add color icons
+
+sometimes the student give link to repo which include other asignemnts. in this case stop and ask me which folder contains the solution
+
+if there is problem in the submission i.e. the student sent 3 times the same answer then write the feedback about the duplication and also at the last sentence
+"ההגשה נרשמה עם הערות" instead of  "ההגשה נרשמה" 
+
+Please be more accurate: if a question is duplicated three times, write that it was 'mistakenly sent 3 times' instead of saying it's 'missing'
+
+if the student mixed the question numbers or file names then check by content and stop to ask me before proceeding with grading
+
+write the comments inside the feedback of the question i.e.
+So format should be like:
+שאלה 1 - ...
+Comment for Question 1
+שאלה 2 - ...
+Comment for Question 2
+שאלה 3 - ...
+Comment for Question 3
+
+if you dont find the markdown by the email stop and ask me
+
+dont say תקינה say נכונה i.e. האיחוד נעשה בצורה נכונה
+
+dont say קיבוץ say איחוד
+
+if student answers bonus quesiton add יפה! i.e. שאלת בונוס - נכון! יפה!
